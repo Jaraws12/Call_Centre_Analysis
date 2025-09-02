@@ -1,0 +1,12 @@
+node_modules/
+venv/
+__pycache__/
+best_model49.keras
+best_model69.keras
+secrets.env
+test.js
+test2.py
+test.json
+transcribe.py
+temp_response.json
+model.json
